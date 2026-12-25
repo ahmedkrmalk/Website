@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TukMap – التحميل الرسمي وسياسة التفعيل</title>
+    <meta name="description" content="الصفحة الرسمية لتحميل تطبيق TukMap والاطلاع على سياسة الدفع والتفعيل والاستخدام.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --card-light: #273549;
+            --text: #f1f5f9;
+            --muted: #94a3b8;
+            --primary: #10b981;
+            --primary-hover: #059669;
+            --accent: #38bdf8;
+            --warning: #f59e0b;
+            --border: rgba(255, 255, 255, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+            background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 50%, #090d16 100%);
+            color: var(--text);
+            line-height: 1.85;
+            min-height: 100vh;
+            padding: 20px 14px 48px;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+
+        /* Hero / Download Card */
+        .hero {
+            background: linear-gradient(145deg, #1e293b, #0f172a);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 36px 24px;
+            text-align: center;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+            margin-bottom: 24px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            left: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.14);
+            color: #34d399;
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            background: linear-gradient(90deg, #fff, #cbd5e1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--muted);
+            font-size: 1.02rem;
+            max-width: 580px;
+            margin: 0 auto 24px;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.15rem;
+            font-weight: 800;
+            padding: 15px 32px;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 30px rgba(16, 185, 129, 0.45);
+        }
+
+        .file-info {
+            margin-top: 12px;
+            font-size: 0.88rem;
+            color: var(--muted);
+        }
+
+        .file-info code {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--accent);
+            padding: 2px 8px;
+            border-radius: 6px;
+            font-family: monospace;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        /* Quick Nav */
+        .quick-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .quick-nav a {
+            background: var(--card);
+            border: 1px solid var(--border);
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 10px;
+            transition: 0.2s;
+        }
+
+        .quick-nav a:hover {
+            border-color: var(--accent);
+            color: #fff;
+        }
+
+        /* Policy Container */
+        .policy-wrapper {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 28px 24px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+        }
+
+        .policy-header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 18px;
+            margin-bottom: 22px;
+        }
+
+        .policy-header h2 {
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .policy-header p {
+            color: var(--muted);
+            font-size: 0.96rem;
+        }
+
+        .section-card {
+            background: var(--card-light);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+        }
+
+        .section-card h3 {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-card ul {
+            padding-right: 20px;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+        }
+
+        .section-card li {
+            margin-bottom: 8px;
+        }
+
+        .section-card li:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight-box {
+            background: rgba(245, 158, 11, 0.1);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            color: #fde68a;
+            border-radius: 14px;
+            padding: 14px 18px;
+            margin-top: 20px;
+            font-size: 0.94rem;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 28px;
+            padding: 18px 12px;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        footer strong {
+            color: #fff;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8rem; }
+            .policy-wrapper { padding: 20px 14px; }
+            .section-card { padding: 14px 14px; }
+            .download-btn { width: 100%; font-size: 1.05rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Download Section -->
+        <header class="hero">
+            <span class="badge">🛡️ الصفحة الرسمية للتحميل والسياسات</span>
+            <h1>TukMap</h1>
+            <p>أداة مساعدة للسائق على الطريق. قم بتحميل أحدث نسخة مباشرةً، واطلع على سياسة الدفع والتفعيل قبل الشراء.</p>
+            
+            <!-- الرابط المباشر لملف الـ APK في نفس المستودع -->
+            <a href="./TukMap.apk" download="TukMap.apk" class="download-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                تحميل التطبيق مباشر (APK)
+            </a>
+            <div class="file-info">
+                اسم الملف: <code>TukMap.apk</code> • لأجهزة أندرويد فقط
+            </div>
+        </header>
+
+        <!-- Quick Navigation -->
+        <nav class="quick-nav">
+            <a href="#sec1">سياسة الدفع</a>
+            <a href="#sec2">كود التفعيل</a>
+            <a href="#sec3">الاسترداد</a>
+            <a href="#sec4">الحماية</a>
+            <a href="#sec5">مسؤولية المستخدم</a>
+            <a href="#sec6">حقوق المطور</a>
+            <a href="#sec7">الموافقة</a>
+        </nav>
+
+        <!-- Policy Content -->
+        <main class="policy-wrapper">
+            <div class="policy-header">
+                <h2>🛡️ سياسة الدفع والتفعيل والاستخدام – TukMap</h2>
+                <p>مرحباً بك في <strong>TukMap</strong>. نحرص على تقديم تجربة استخدام واضحة وآمنة، ولذلك يرجى قراءة سياسة الدفع والتفعيل التالية بعناية قبل شراء التطبيق أو تفعيل النسخة الكاملة.</p>
+            </div>
+
+            <section class="section-card" id="sec1">
+                <h3>أولاً: سياسة الدفع</h3>
+                <ul>
+                    <li>يتم شراء التفعيل من خلال وسيلة الدفع الرسمية المتاحة داخل التطبيق فقط.</li>
+                    <li>لا نطلب من المستخدم تحويل أي مبالغ مالية إلى أرقام هواتف أو حسابات شخصية خارج نظام الدفع الرسمي.</li>
+                    <li>لا يتحمل مطور التطبيق مسؤولية أي مبالغ يتم تحويلها إلى أشخاص أو جهات غير معتمدة.</li>
+                    <li>يجب التأكد من السعر وشروط التفعيل قبل إتمام عملية الشراء.</li>
+                    <li>عملية الشراء تتم مقابل ترخيص استخدام النسخة الكاملة من التطبيق وفق الشروط الموضحة هنا.</li>
+                </ul>
+            </section>
+
+            <section class="section-card" id="sec2">
+                <h3>ثانياً: سياسة كود التفعيل</h3>
+                <ul>
+                    <li>عملية الشراء تتم مرة واحدة فقط، ولا توجد رسوم اشتراك شهرية أو سنوية.</li>
+                    <li>كود التفعيل مخصص لجهاز واحد فقط.</li>
+                    <li>يتم ربط كود التفعيل بمعرّف الجهاز عند إتمام التفعيل.</li>
+                    <li>لا يجوز استخدام كود التفعيل على أكثر من جهاز.</li>
+                    <li>لا يجوز نقل الترخيص إلى جهاز آخر أو بيعه أو التنازل عنه.</li>
+                    <li>لا يتحمل المطور مسؤولية فقدان إمكانية الوصول إلى الجهاز نتيجة تغييره أو فقدانه أو تلفه أو إعادة ضبطه إذا ترتب على ذلك فقدان بيانات التفعيل.</li>
+                    <li>لا يشمل مبلغ الشراء حق الحصول على كود بديل عند تغيير الهاتف أو فقدان كود التفعيل أو فقدان بيانات الجهاز.</li>
+                </ul>
+            </section>
+
+            <section class="section-card" id="sec3">
+                <h3>ثالثاً: سياسة الاسترداد وإعادة التفعيل</h3>
+                <ul>
+                    <li>يرجى التأكد من توافق جهازك مع التطبيق وعمل الوظائف الأساسية قبل الشراء.</li>
+                    <li>بعد إتمام الشراء واستخدام كود التفعيل، لا يجوز المطالبة باسترداد المبلغ لمجرد تغيير الرأي أو تغيير الجهاز أو عدم الرغبة في الاستمرار باستخدام التطبيق.</li>
+                    <li>لا يشمل الترخيص إعادة التفعيل على جهاز آخر بعد استهلاك التفعيل على الجهاز الأول.</li>
+                    <li>لا يتم إصدار أكواد تفعيل إضافية مجاناً بسبب حذف التطبيق أو إعادة تثبيته أو تغيير الهاتف.</li>
+                    <li>تخضع طلبات الاسترداد والاستثناءات للحقوق التي يقررها القانون وسياسات جهة الدفع المعتمدة، ولا تلغي هذه السياسة أي حقوق قانونية إلزامية للمستهلك.</li>
+                </ul>
+            </section>
+
+            <section class="section-card" id="sec4">
+                <h3>رابعاً: حماية كود التفعيل</h3>
+                <ul>
+                    <li>كود التفعيل مخصص للمشتري وحده.</li>
+                    <li>يمنع نشر الكود أو مشاركته مع الآخرين.</li>
+                    <li>يمنع بيع الأكواد أو تداولها أو إعادة توزيعها دون إذن كتابي من المطور.</li>
+                    <li>يمنع التلاعب بنظام التفعيل أو محاولة تجاوز الحماية البرمجية.</li>
+                    <li>يحق للمطور اتخاذ الإجراءات المناسبة عند ثبوت التلاعب أو الاحتيال أو الاستخدام غير المصرح به، مع مراعاة الحقوق القانونية للمستخدم.</li>
+                </ul>
+            </section>
+
+            <section class="section-card" id="sec5">
+                <h3>خامساً: مسؤولية المستخدم</h3>
+                <ul>
+                    <li>يتحمل المستخدم مسؤولية التأكد من أن جهازه مناسب لتشغيل التطبيق.</li>
+                    <li>يجب منح التطبيق الأذونات اللازمة للاستفادة من وظائف GPS والتنبيهات والعمل في الخلفية.</li>
+                    <li>تختلف دقة بعض الخدمات حسب الجهاز وتوفر الإنترنت وإشارات GPS وبيانات الخرائط.</li>
+                    <li>التطبيق أداة مساعدة للسائق ولا يغني عن الانتباه للطريق أو الالتزام بقواعد المرور.</li>
+                    <li>لا يضمن التطبيق اكتشاف جميع المطبات أو المخاطر أو منع الحوادث.</li>
+                </ul>
+            </section>
+
+            <section class="section-card" id="sec6">
+                <h3>سادساً: حقوق المطور</h3>
+                <ul>
+                    <li>جميع الحقوق المتعلقة باسم TukMap وتصميمه وبرمجياته ونظام التفعيل ومحتواه محفوظة لأصحابها.</li>
+                    <li>يمنع نسخ التطبيق أو تعديله أو إعادة توزيعه أو استغلاله تجارياً دون الحصول على موافقة مسبقة من صاحب الحقوق.</li>
+                </ul>
+            </section>
+
+            <section class="section-card" id="sec7">
+                <h3>سابعاً: الموافقة على السياسة</h3>
+                <p style="color:#e2e8f0; font-size:0.95rem;">
+                    باستكمال عملية الشراء والتفعيل، يقر المستخدم بأنه اطلع على شروط الدفع والتفعيل وفهم أن الترخيص مخصص لجهاز واحد فقط، وأن عملية الشراء تتم مرة واحدة دون اشتراك دوري.
+                </p>
+            </section>
+
+            <div class="highlight-box">
+                📌 ملاحظة: عند تحديث التطبيق، تأكد من تحميل ملف TukMap.apk من هذه الصفحة الرسمية فقط.
+            </div>
+        </main>
+
+        <footer>
+            <p><strong>TukMap – شكراً لثقتك بنا.</strong></p>
+            <p>نسعى دائماً إلى تطوير التطبيق وتحسين تجربة الاستخدام وتقديم خدمة موثوقة لمستخدمينا.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
